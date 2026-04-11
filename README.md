@@ -1,3 +1,6 @@
+#live Demo 
+https://deep-fake-trust-layerz.vercel.app/
+
 # Deepfake Trust Layer
 
 A React + Vite web app that estimates whether text, code, images, or audio may be AI-generated using frontend-only heuristic scoring.
